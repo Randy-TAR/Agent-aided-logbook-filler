@@ -11,7 +11,7 @@ This project is a python code that fills a daily logbook using AI summaries of t
 ## Setup / Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/repo-name.git
+   git clone https://github.com/Randy-TAR/Agent-aided-logbook-filler.git
 
 2. Create a virtual environment:
 python -m venv venv
